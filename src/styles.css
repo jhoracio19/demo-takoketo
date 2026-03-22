@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #f97316;
+  --color-brand-orange-light: #fb923c;
+  --color-brand-orange-dark: #ea580c;
+  --color-brand-amber: #fbbf24;
+  --color-dark-950: #0a0905;
+  --color-dark-900: #111008;
+  --color-dark-800: #1c1a10;
+  --color-dark-700: #2a2618;
+  --color-dark-600: #3a3520;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-dark-950);
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-dark-950);
+    color: #f5f0e8;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .bg-grain {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  }
+
+  .text-cream {
+    color: #f5f0e8;
+  }
+
+  .text-cream-muted {
+    color: #b8b09c;
+  }
+}
